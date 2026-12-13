@@ -22,6 +22,10 @@ A simplified version of the setup guide designed for printing or exporting as a 
 
 [Open the PDF-friendly guide](./google-play-setup-guide-for-pdf.html)
 
+### Save a PDF
+
+Open [the print version](google-play-setup-guide-for-pdf.html) locally in your browser. Use **Ctrl+P** on Windows or Linux, or **Command+P** on macOS. Select **Save as PDF** and check the preview before saving.
+
 ## 🚀 How to Use
 
 1. Clone or download this repository.
@@ -37,6 +41,7 @@ No build tools or dependencies are required. The guides run directly in a browse
 How_to-_Open_Google_Play_developer_account/
 ├── google-play-developer-account-guide.html
 ├── google-play-setup-guide-for-pdf.html
+├── uploads/
 └── README.md
 ```
 
@@ -56,3 +61,7 @@ Google Play policies, verification requirements, fees, and account registration 
 ## 📄 License
 
 This repository is intended as an educational and reference resource. Check the repository files for any additional licensing or usage information.
+
+## Author
+
+Aditya Basavaraj
