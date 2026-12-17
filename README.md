@@ -2,6 +2,12 @@
 
 A practical, step-by-step guide for setting up a **Google Play Developer account** and getting ready to publish Android applications on Google Play.
 
+## Illustrated walkthrough
+
+[![Save an offline copy of the setup guide](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/How_to-_Open_Google_Play_developer_account/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/How_to-_Open_Google_Play_developer_account/main/docs/walkthrough.mp4)
+
 ## 📚 What's Included
 
 This repository contains two HTML-based guides:
